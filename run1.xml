@@ -1,0 +1,9 @@
+<testsuite name="store">
+  <testcase classname="store" name="cart"></testcase>
+  <testcase classname="store" name="retry"></testcase>
+  <testcase classname="store" name="login"><failure/></testcase>
+  <testcase classname="store" name="tax"><error/></testcase>
+  <testcase classname="store" name="locale"><failure/></testcase>
+  <testcase classname="store" name="import"><failure/></testcase>
+  <testcase classname="store" name="list"></testcase>
+</testsuite>
